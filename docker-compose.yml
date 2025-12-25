@@ -1,0 +1,31 @@
+services:
+  # ============================
+  # Production site (Nginx)
+  # ============================
+  galina-site:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: galina-site
+    ports:
+      - "3001:80"      # доступ к сайту через localhost:3001
+    environment:
+      NODE_ENV: production
+    restart: unless-stopped
+
+  # ============================
+  # Development server (Vite + hot-reload)
+  # ============================
+  galina-site-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: galina-site-dev
+    ports:
+      - "5174:5173"    # Vite dev сервер
+    environment:
+      NODE_ENV: development
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm run dev

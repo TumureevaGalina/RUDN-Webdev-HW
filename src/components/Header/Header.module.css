@@ -1,0 +1,63 @@
+.headerRoot {
+  width: 100%;
+  background: #081130;
+  color: #ffffff;
+}
+
+.headerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 54px 0 31px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: row;
+  gap: 70px;
+  align-items: center;
+}
+
+.brand {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 143%;
+}
+
+.location__container {
+   display:  flex;
+  flex-direction: row;
+  gap: 70px;
+  align-items: center;
+}
+
+.location {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 150%;
+  color: #ffffff;
+}
+
+.headerRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.phoneLink {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 152%;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.workTime {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 150%;
+  color: #ffffff;
+}
